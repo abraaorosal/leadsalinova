@@ -1,5 +1,6 @@
-// Endpoint configurável que recebe o JSON do lead (ex.: API local que grava em SQLite).
-const LEADS_ENDPOINT = 'http://localhost:3000/leads';
+// Endpoint configurável que recebe o JSON do lead.
+// Produção (Vercel serverless + Neon):
+const LEADS_ENDPOINT = 'https://leadsalinova.vercel.app/api/leads';
 
 const areaConfig = {
   purchases: { label: 'Compras', max: 15 },

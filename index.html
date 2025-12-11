@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnóstico Gratuito - Saúde do Negócio de Alimentação</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-brand">
+        <div class="logo-wrap">
+          <img src="Alinova.jpeg" alt="Logo Alinova" class="logo">
+        </div>
+        <div class="hero-text">
+          <p class="consultancy-name">ALINOVA CONSULTORIA</p>
+          <h1 class="hero-title">Diagnóstico Gratuito – Saúde do Negócio de Alimentação</h1>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <p class="subtitle">Responda às perguntas abaixo e descubra, em poucos minutos, como está a saúde da gestão do seu negócio de alimentação.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="diagnosticForm" novalidate>
+      <section class="card">
+        <div class="card-header-row">
+          <h2>Identificação do Negócio</h2>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="businessName">Nome do estabelecimento *</label>
+            <input type="text" id="businessName" name="businessName" required placeholder="Ex.: Bistrô Sabor da Casa">
+          </div>
+          <div class="form-group">
+            <label for="businessType">Tipo de negócio</label>
+            <select id="businessType" name="businessType">
+              <option value="Restaurante">Restaurante</option>
+              <option value="Hamburgueria">Hamburgueria</option>
+              <option value="Pizzaria">Pizzaria</option>
+              <option value="Confeitaria">Confeitaria</option>
+              <option value="Açaíteria">Açaíteria</option>
+              <option value="Lanchonete">Lanchonete</option>
+              <option value="Sorveteria">Sorveteria</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ownerName">Nome do responsável *</label>
+            <input type="text" id="ownerName" name="ownerName" required placeholder="Ex.: Maria Silva">
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail para envio do relatório *</label>
+            <input type="email" id="email" name="email" required placeholder="Ex.: contato@exemplo.com">
+          </div>
+          <div class="form-group full-row">
+            <label for="whatsapp">WhatsApp para contato *</label>
+            <input type="tel" id="whatsapp" name="whatsapp" required placeholder="Ex.: (85) 99999-0000">
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Compras</h2>
+        <div class="questions">
+          <div class="question-group" data-question="5" data-area="purchases">
+            <p>5. Cadastro organizado dos fornecedores</p>
+            <div class="options">
+              <label><input type="radio" name="q5" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q5" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q5" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q5" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="6" data-area="purchases">
+            <p>6. Comparação de preços entre fornecedores</p>
+            <div class="options">
+              <label><input type="radio" name="q6" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q6" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q6" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q6" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="7" data-area="purchases">
+            <p>7. Planejamento semanal de compras</p>
+            <div class="options">
+              <label><input type="radio" name="q7" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q7" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q7" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q7" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="8" data-area="purchases">
+            <p>8. Negociação de prazos e condições</p>
+            <div class="options">
+              <label><input type="radio" name="q8" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q8" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q8" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q8" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="9" data-area="purchases">
+            <p>9. Avaliação periódica da qualidade dos insumos</p>
+            <div class="options">
+              <label><input type="radio" name="q9" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q9" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q9" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q9" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Gestão de Compras</h2>
+        <div class="questions">
+          <div class="question-group" data-question="10" data-area="purchasingManagement">
+            <p>10. Pessoa responsável pelas compras</p>
+            <div class="options">
+              <label><input type="radio" name="q10" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q10" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q10" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q10" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="11" data-area="purchasingManagement">
+            <p>11. Reposição baseada no consumo real</p>
+            <div class="options">
+              <label><input type="radio" name="q11" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q11" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q11" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q11" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="12" data-area="purchasingManagement">
+            <p>12. Lista de compras atualizada</p>
+            <div class="options">
+              <label><input type="radio" name="q12" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q12" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q12" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q12" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="13" data-area="purchasingManagement">
+            <p>13. Limite de quantidade para evitar excessos</p>
+            <div class="options">
+              <label><input type="radio" name="q13" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q13" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q13" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q13" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="14" data-area="purchasingManagement">
+            <p>14. Conferência do pedido (NF vs entrega)</p>
+            <div class="options">
+              <label><input type="radio" name="q14" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q14" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q14" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q14" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Estoque</h2>
+        <div class="questions">
+          <div class="question-group" data-question="15" data-area="inventory">
+            <p>15. Controle de validade, lote e PEPS</p>
+            <div class="options">
+              <label><input type="radio" name="q15" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q15" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q15" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q15" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="16" data-area="inventory">
+            <p>16. Inventário semanal/quinzenal</p>
+            <div class="options">
+              <label><input type="radio" name="q16" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q16" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q16" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q16" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="17" data-area="inventory">
+            <p>17. Organização do estoque por categoria</p>
+            <div class="options">
+              <label><input type="radio" name="q17" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q17" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q17" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q17" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="18" data-area="inventory">
+            <p>18. Controle de perdas e desperdícios</p>
+            <div class="options">
+              <label><input type="radio" name="q18" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q18" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q18" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q18" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="19" data-area="inventory">
+            <p>19. Fichas técnicas completas</p>
+            <div class="options">
+              <label><input type="radio" name="q19" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q19" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q19" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q19" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="20" data-area="inventory">
+            <p>20. Acompanhamento mensal do CMV</p>
+            <div class="options">
+              <label><input type="radio" name="q20" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q20" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q20" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q20" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="21" data-area="inventory">
+            <p>21. Monitoramento das temperaturas</p>
+            <div class="options">
+              <label><input type="radio" name="q21" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q21" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q21" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q21" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Precificação</h2>
+        <div class="questions">
+          <div class="question-group" data-question="22" data-area="pricing">
+            <p>22. Ficha técnica completa dos produtos</p>
+            <div class="options">
+              <label><input type="radio" name="q22" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q22" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q22" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q22" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="23" data-area="pricing">
+            <p>23. Precificação considerando CMV, despesas, impostos e margem</p>
+            <div class="options">
+              <label><input type="radio" name="q23" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q23" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q23" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q23" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="24" data-area="pricing">
+            <p>24. Margem por categoria</p>
+            <div class="options">
+              <label><input type="radio" name="q24" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q24" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q24" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q24" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="25" data-area="pricing">
+            <p>25. Revisão periódica da ficha técnica</p>
+            <div class="options">
+              <label><input type="radio" name="q25" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q25" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q25" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q25" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="26" data-area="pricing">
+            <p>26. Conhecimento do custo real por produto</p>
+            <div class="options">
+              <label><input type="radio" name="q26" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q26" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q26" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q26" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="27" data-area="pricing">
+            <p>27. Análise de lucratividade individual</p>
+            <div class="options">
+              <label><input type="radio" name="q27" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q27" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q27" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q27" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Financeiro</h2>
+        <div class="questions">
+          <div class="question-group" data-question="28" data-area="financial">
+            <p>28. Registro diário de entradas e saídas</p>
+            <div class="options">
+              <label><input type="radio" name="q28" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q28" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q28" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q28" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="29" data-area="financial">
+            <p>29. Conciliação bancária</p>
+            <div class="options">
+              <label><input type="radio" name="q29" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q29" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q29" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q29" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="30" data-area="financial">
+            <p>30. Separação total entre finanças pessoais e empresariais</p>
+            <div class="options">
+              <label><input type="radio" name="q30" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q30" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q30" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q30" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="31" data-area="financial">
+            <p>31. Conhecimento do lucro líquido mensal</p>
+            <div class="options">
+              <label><input type="radio" name="q31" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q31" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q31" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q31" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="32" data-area="financial">
+            <p>32. Controle das taxas de cartão</p>
+            <div class="options">
+              <label><input type="radio" name="q32" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q32" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q32" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q32" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="33" data-area="financial">
+            <p>33. Provisão de impostos e despesas fixas</p>
+            <div class="options">
+              <label><input type="radio" name="q33" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q33" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q33" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q33" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+          <div class="question-group" data-question="34" data-area="financial">
+            <p>34. Acompanhamento da margem de contribuição</p>
+            <div class="options">
+              <label><input type="radio" name="q34" value="0">0<span>Não acontece</span></label>
+              <label><input type="radio" name="q34" value="1">1<span>Irregular</span></label>
+              <label><input type="radio" name="q34" value="2">2<span>Parcial</span></label>
+              <label><input type="radio" name="q34" value="3">3<span>Sempre</span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button type="submit" class="primary">Ver resultado do diagnóstico</button>
+        <button type="button" id="resetBtn" class="ghost">Refazer diagnóstico</button>
+      </div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+    </form>
+
+    <section id="resultSection" class="card result hidden">
+      <div class="result-header">
+        <div>
+          <p class="eyebrow">Resultado Geral do Diagnóstico</p>
+          <h3 id="resultTitle">Sua saúde do negócio está: —</h3>
+          <p id="resultMessage">Preencha o formulário para ver seu diagnóstico.</p>
+          <div class="score-display">
+            <span class="score-number" id="overallScore">0%</span>
+            <span id="overallBadge" class="badge">—</span>
+          </div>
+        </div>
+        <div class="emoji" id="resultEmoji">🙂</div>
+      </div>
+
+      <div class="areas-grid" id="areasGrid"></div>
+
+      <p id="leadNotice" class="lead-notice is-hidden" aria-live="polite"></p>
+
+      <div class="cta-card">
+        <p>Quer apoio para implementar melhorias rápidas e ganhar margem?</p>
+        <a class="whatsapp-btn" href="https://wa.me/5585988629561?text=Ol%C3%A1!%20Acabei%20de%20fazer%20o%20Diagn%C3%B3stico%20Alinova%20e%20quero%20apoio%20para%20implementar%20melhorias%20e%20ganhar%20margem." target="_blank" rel="noopener noreferrer">
+          <span class="icon">💬</span>
+          Quero ajuda para melhorar meu negócio no WhatsApp
+        </a>
+        <!-- Substitua SEU_NUMERO_WHATSAPP pelo número da Alinova no formato internacional, ex.: 5585999999999 -->
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
